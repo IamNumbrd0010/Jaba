@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IstyCakes</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>IstyCakes</h1>
+    <p>Sweet moments, made special 🎂</p> <br>
+
+    <h3>We do cakes, suprises and stuff</h3>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+
+    <div class="card" onclick="goTo('cakes.html')">
+      <div class="overlay"></div>
+      <h2>🎂 Cakes</h2>
+    </div>
+
+    <div class="card" onclick="goTo('cookies.html')">
+      <div class="overlay"></div>
+      <h2>🍪 Cookies</h2>
+    </div>
+
+    <div class="card" onclick="goTo('convocation.html')">
+      <div class="overlay"></div>
+      <h2>🎓 Convocation</h2>
+    </div>
+
+    <div class="card" onclick="goTo('surprise.html')">
+      <div class="overlay"></div>
+      <h2>🎁 Surprise</h2>
+    </div>
+
+  </section>
+
+  <script>
+    function goTo(page) {
+      window.location.href = page;
+    }
+  </script>
+
+</body>
+</html>

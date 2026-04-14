@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cakes - IstyCakes</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="top-bar">
+    <span onclick="goBack()">←</span>
+    <h2>Cakes</h2>
+  </div>
+
+  <!-- Intro -->
+  <div class="page-intro">
+    Pick your perfect cake 🎂
+  </div>
+
+  <!-- Options -->
+  <section class="categories">
+
+    <div class="card" onclick="goTo('cupcakes.html')">
+      <div class="overlay"></div>
+      <h2>🧁 Cupcakes</h2>
+    </div>
+
+    <div class="card" onclick="goTo('bento.html')">
+      <div class="overlay"></div>
+      <h2>🎂 Bento Cakes</h2>
+    </div>
+
+  </section>
+
+  <script>
+    function goBack() {
+      window.history.back();
+    }
+
+    function goTo(page) {
+      window.location.href = page;
+    }
+  </script>
+
+</body>
+</html>
